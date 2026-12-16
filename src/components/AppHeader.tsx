@@ -1,7 +1,8 @@
-export type AppMode = "query" | "report" | "story";
+export type AppMode = "query" | "report" | "story" | "disaster";
 
 const MODES: { id: AppMode; label: string }[] = [
   { id: "query", label: "查詢模式" },
+  { id: "disaster", label: "災害防救" },
   { id: "report", label: "回報災情" },
   { id: "story", label: "故事地圖" },
 ];

@@ -17,12 +17,39 @@ import type { Report } from "../types/report";
 import type { FeatureCollection } from "geojson";
 import "leaflet/dist/leaflet.css";
 import L, { type LeafletMouseEvent, type PathOptions } from "leaflet";
-import { Trash2, Search } from "lucide-react";
+import { Trash2, Search, ShieldAlert } from "lucide-react";
 import { MapToolbar, MeasureLayer, type MeasureKind } from "./MapTools";
 import { GUANGFU_BOUNDS } from "../lib/guangfu";
 import LayerPanel, { type LayerOption, type OverlayState } from "./LayerPanel";
 import { StoryLayer, type OpenPhoto } from "./StoryMap";
 import type { StoryRegion } from "../types/story";
+import {
+  DEFAULT_FLOOD_DURATION,
+  DEFAULT_FLOOD_RAINFALL,
+  makeScenarioKey,
+} from "../config/floodScenarios";
+import { useMonitoringData } from "../hooks/useMonitoringData";
+import {
+  analyzeRoutesAndBlockages,
+  extractRoadHazardReports,
+  fetchEvacuationStaticBundle,
+  fetchShelterStatusMap,
+  type EvacuationStaticBundle,
+} from "../services/shelterService";
+import type {
+  EvacuationRouteCollection,
+  FloodDurationHours,
+  FloodRainfallMm,
+  RainfallWindowKey,
+  ShelterStatusRecord,
+  WarningZoneCollection,
+} from "../types/disaster";
+import DisasterPanel from "./disaster/DisasterPanel";
+import EvacuationRouteLayer from "./disaster/EvacuationRouteLayer";
+import FloodScenarioLayer from "./disaster/FloodScenarioLayer";
+import RainfallLayer from "./disaster/RainfallLayer";
+import ShelterLayer from "./disaster/ShelterLayer";
+import WaterLevelLayer from "./disaster/WaterLevelLayer";
 
 const normalizeAddress = (addr: string) => {
   return addr
@@ -71,6 +98,10 @@ type MapViewProps = {
   onClearPolygon?: () => void;
   /** 是否顯示已回報的災情點位與範圍（只在回報災情模式顯示） */
   showReports: boolean;
+  /** 災害防救模式與面板開關 */
+  disasterMode?: boolean;
+  disasterOpen?: boolean;
+  onToggleDisaster?: (open: boolean) => void;
   /** 故事地圖模式：顯示區域標籤 */
   story?: {
     regions: StoryRegion[];
@@ -302,6 +333,9 @@ function MapView({
   onClearPolygon,
   hideDrawHint = false,
   showReports,
+  disasterMode = false,
+  disasterOpen = false,
+  onToggleDisaster,
   story,
 }: MapViewProps) {
   const [searchQuery, setSearchQuery] = useState("");
@@ -345,6 +379,64 @@ function MapView({
 
   // PPGIS 多邊形災害範圍繪製 State
   const [drawingPoints, setDrawingPoints] = useState<[number, number][]>([]);
+
+  // === 災害防救模組（01 淹水潛勢 / 02 即時水情 / 03 防災避難）State ===
+  const [floodEnabled, setFloodEnabled] = useState(false);
+  const [floodDuration, setFloodDuration] = useState<FloodDurationHours>(DEFAULT_FLOOD_DURATION);
+  const [floodRainfall, setFloodRainfall] = useState<FloodRainfallMm>(DEFAULT_FLOOD_RAINFALL);
+  const [floodTransparency, setFloodTransparency] = useState(20);
+  const [floodLoading, setFloodLoading] = useState(false);
+  const [floodError, setFloodError] = useState<string | null>(null);
+
+  const [showRainLayer, setShowRainLayer] = useState(false);
+  const [showWaterLayer, setShowWaterLayer] = useState(false);
+  const [rainWindow, setRainWindow] = useState<RainfallWindowKey>("rain_24h");
+  const [selectedStationId, setSelectedStationId] = useState<string | null>(null);
+
+  const hydroActive = disasterOpen || disasterMode || showRainLayer || showWaterLayer;
+  const hydro = useMonitoringData(hydroActive);
+
+  const [evacBundle, setEvacBundle] = useState<EvacuationStaticBundle>({
+    shelters: { type: "FeatureCollection", features: [] },
+    assemblyPoints: { type: "FeatureCollection", features: [] },
+    routes: { type: "FeatureCollection", features: [] },
+    warningZones: { type: "FeatureCollection", features: [] },
+    guangfuBoundary: null,
+    metadata: null,
+  });
+  const [shelterStatusMap, setShelterStatusMap] = useState<Map<string, ShelterStatusRecord>>(
+    () => new Map()
+  );
+  const [showShelters, setShowShelters] = useState(false);
+  const [showAssemblyPoints, setShowAssemblyPoints] = useState(false);
+  const [showRoutes, setShowRoutes] = useState(false);
+  const [showWarningZones, setShowWarningZones] = useState(false);
+  const [showHazardBuffers, setShowHazardBuffers] = useState(false);
+  const [showNlscVerifyLayer, setShowNlscVerifyLayer] = useState(false);
+  const [townshipFilter, setTownshipFilter] = useState("all");
+  const [vulnerableOnly, setVulnerableOnly] = useState(false);
+  const [shelterKeyword, setShelterKeyword] = useState("");
+
+  useEffect(() => {
+    void fetchEvacuationStaticBundle().then((b) => setEvacBundle(b));
+    void fetchShelterStatusMap().then((m) => setShelterStatusMap(m));
+  }, []);
+
+  const roadHazards = useMemo(() => extractRoadHazardReports(reports), [reports]);
+  const { routeLengthsKm, alertsByRoute } = useMemo(
+    () => analyzeRoutesAndBlockages(evacBundle.routes, roadHazards),
+    [evacBundle.routes, roadHazards]
+  );
+
+  const riverGovernanceOn = isOn("dikeLand") && isOn("governance") && isOn("backwater");
+  const toggleRiverGovernance = (on: boolean) => {
+    setOverlayState((prev) => ({
+      ...prev,
+      dikeLand: { ...prev.dikeLand, on },
+      governance: { ...prev.governance, on },
+      backwater: { ...prev.backwater, on },
+    }));
+  };
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}fataan_reserve.geojson`)
@@ -1338,12 +1430,147 @@ function MapView({
               onOpenPhoto={story.onOpenPhoto}
             />
           )}
+
+          {/* === 災害防救模組疊加圖層（可與既有地籍、底圖、治理線自由同時套疊） === */}
+          <FloodScenarioLayer
+            enabled={floodEnabled}
+            scenarioKey={makeScenarioKey(floodDuration, floodRainfall)}
+            transparency={floodTransparency}
+            onLoadingChange={setFloodLoading}
+            onErrorChange={setFloodError}
+          />
+          <EvacuationRouteLayer
+            showRoutes={showRoutes}
+            routes={evacBundle.routes}
+            routeLengthsKm={routeLengthsKm}
+            alertsByRoute={alertsByRoute}
+            showWarningZones={showWarningZones}
+            warningZones={evacBundle.warningZones}
+            showHazardBuffers={showHazardBuffers}
+            hazards={roadHazards}
+          />
+          <ShelterLayer
+            enabled={showShelters}
+            shelters={evacBundle.shelters}
+            assemblyPoints={evacBundle.assemblyPoints}
+            showAssemblyPoints={showAssemblyPoints}
+            showNlscVerifyLayer={showNlscVerifyLayer}
+            statusMap={shelterStatusMap}
+            townshipFilter={townshipFilter}
+            vulnerableOnly={vulnerableOnly}
+            keywordFilter={shelterKeyword}
+          />
+          <RainfallLayer
+            enabled={showRainLayer}
+            stations={hydro.stations}
+            windowKey={rainWindow}
+            selectedStationId={selectedStationId}
+            onSelectStation={setSelectedStationId}
+          />
+          <WaterLevelLayer
+            enabled={showWaterLayer}
+            stations={hydro.stations}
+            selectedStationId={selectedStationId}
+            onSelectStation={setSelectedStationId}
+          />
         </MapContainer>
+
+        {disasterMode && !disasterOpen && (
+          <button
+            type="button"
+            className="disaster-reopen-pill"
+            onClick={() => onToggleDisaster?.(true)}
+          >
+            <ShieldAlert size={16} />
+            <span>展開災害防救面板</span>
+          </button>
+        )}
+
+        {disasterOpen && (
+          <DisasterPanel
+            onClose={() => onToggleDisaster?.(false)}
+            floodEnabled={floodEnabled}
+            onToggleFlood={setFloodEnabled}
+            floodDuration={floodDuration}
+            floodRainfall={floodRainfall}
+            onFloodScenarioChange={(d, r) => {
+              setFloodDuration(d);
+              setFloodRainfall(r);
+            }}
+            floodTransparency={floodTransparency}
+            onFloodTransparencyChange={setFloodTransparency}
+            floodLoading={floodLoading}
+            floodError={floodError}
+            guangfuCadastralOn={isOn("cadastral")}
+            fenglinCadastralOn={isOn("fenglinCadastral")}
+            riverGovernanceOn={riverGovernanceOn}
+            onToggleGuangfuCadastral={(on) =>
+              setOverlayState((prev) => ({ ...prev, cadastral: { ...prev.cadastral, on } }))
+            }
+            onToggleFenglinCadastral={(on) =>
+              setOverlayState((prev) => ({
+                ...prev,
+                fenglinCadastral: { ...prev.fenglinCadastral, on },
+              }))
+            }
+            onToggleRiverGovernance={toggleRiverGovernance}
+            stations={hydro.stations}
+            hydroLoading={hydro.loading}
+            hydroError={hydro.error}
+            hydroNotice={hydro.notice}
+            hydroLastRefreshedAt={hydro.lastRefreshedAt}
+            onRefreshHydro={() => void hydro.refresh()}
+            showRainLayer={showRainLayer}
+            onToggleRainLayer={setShowRainLayer}
+            showWaterLayer={showWaterLayer}
+            onToggleWaterLayer={setShowWaterLayer}
+            rainWindow={rainWindow}
+            onRainWindowChange={setRainWindow}
+            selectedStationId={selectedStationId}
+            onSelectStation={setSelectedStationId}
+            evacBundle={evacBundle}
+            shelterStatusMap={shelterStatusMap}
+            hazards={roadHazards}
+            alertsByRoute={alertsByRoute}
+            showShelters={showShelters}
+            onToggleShelters={setShowShelters}
+            showAssemblyPoints={showAssemblyPoints}
+            onToggleAssemblyPoints={setShowAssemblyPoints}
+            showRoutes={showRoutes}
+            onToggleRoutes={setShowRoutes}
+            showWarningZones={showWarningZones}
+            onToggleWarningZones={setShowWarningZones}
+            showHazardBuffers={showHazardBuffers}
+            onToggleHazardBuffers={setShowHazardBuffers}
+            showNlscVerifyLayer={showNlscVerifyLayer}
+            onToggleNlscVerifyLayer={setShowNlscVerifyLayer}
+            townshipFilter={townshipFilter}
+            onTownshipFilterChange={setTownshipFilter}
+            vulnerableOnly={vulnerableOnly}
+            onVulnerableOnlyChange={setVulnerableOnly}
+            keywordFilter={shelterKeyword}
+            onKeywordFilterChange={setShelterKeyword}
+            userLocation={selectedLocation}
+            onLocateUser={handleLocate}
+            isLocating={isLocating}
+            onFlyTo={(lat, lng) => setMapCenter([lat, lng])}
+            onImportCustomRoutes={(fc: EvacuationRouteCollection) =>
+              setEvacBundle((prev) => ({ ...prev, routes: fc }))
+            }
+            onImportCustomZones={(fc: WarningZoneCollection) =>
+              setEvacBundle((prev) => ({ ...prev, warningZones: fc }))
+            }
+          />
+        )}
 
         <MapToolbar
           map={map}
           layersOpen={layersOpen}
           onToggleLayers={() => setLayersOpen((open) => !open)}
+          disasterOpen={disasterOpen}
+          onToggleDisaster={
+            onToggleDisaster ? () => onToggleDisaster(!disasterOpen) : undefined
+          }
           onLocate={handleLocate}
           isLocating={isLocating}
           measureKind={measureKind}

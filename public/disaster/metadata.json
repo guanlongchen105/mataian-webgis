@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-16T02:54:45.530599+00:00",
+  "disclaimer": "本模組整合政府公開防救災圖資與即時觀測，僅供防災規劃與資訊參考。降雨型淹水潛勢圖並非堰塞湖潰決／溢流模擬，亦不代表即時實際淹水範圍；實際災害發生時請一律以中央、花蓮縣政府及鄉鎮公所最新撤離指示為準。",
+  "datasets": {
+    "floodPotential": {
+      "source": "經濟部水利署（政府資料開放平臺 dataset/25766，花蓮縣 207-16.7z）",
+      "generation": "第三代淹水潛勢圖（SOBEK 定量降雨水理模擬）",
+      "year": "2016-12（民國105年12月製作，水工構造物採105年6月前完工資料）",
+      "wmtsTestedAt": "2026-12-16",
+      "wmtsPublicAvailable": false,
+      "notes": "經實測國土測繪圖資服務雲公開 WMTS（GetCapabilities 共 225 圖層）未開放淹水潛勢圖層，故依實作計畫備援策略改採水利署官方花蓮縣原始 Shapefile 裁切研究區（光復、鳳林、萬榮）並轉為 EPSG:4326 GeoJSON。"
+    },
+    "shelters": {
+      "source": "內政部消防署避難收容處所點位檔（data.gov.tw dataset/73242）",
+      "datasetUrl": "https://data.gov.tw/dataset/73242",
+      "count": 40,
+      "townships": [
+        "光復鄉",
+        "鳳林鎮",
+        "萬榮鄉"
+      ],
+      "notes": "平時無中央／地方應變中心開設通報時，開設狀態依規範顯示「未確認」（不代表關閉）。"
+    },
+    "evacuationPlan": {
+      "status": "awaiting_official_confirmation",
+      "notes": "地方公所既有疏散地圖可能早於 2025/09/23 馬太鞍溪堰塞湖溢流災害；依實作計畫規範，未向花蓮縣政府及光復鄉公所確認最新版堰塞湖疏散收容計畫前，不內建未查核之舊版路線當作正式官方撤離指引。系統已支援匯入經查核之官方路線／警戒區 GeoJSON。",
+      "officialLinks": [
+        {
+          "label": "國家災害防救科技中心 3D 災害潛勢地圖",
+          "url": "https://dmap.ncdr.nat.gov.tw/"
+        },
+        {
+          "label": "經濟部水利署防災資訊服務網",
+          "url": "https://fhy.wra.gov.tw/"
+        },
+        {
+          "label": "花蓮縣光復鄉公所防災專區",
+          "url": "https://www.guangfu.gov.tw/"
+        },
+        {
+          "label": "內政部消防署全民防災 e 點通",
+          "url": "https://bear.emic.gov.tw/"
+        }
+      ]
+    }
+  }
+}

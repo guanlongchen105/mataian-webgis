@@ -89,6 +89,7 @@ function App() {
   const [reportGeometry, setReportGeometry] = useState<'point' | 'area' | null>(null);
   const [reportKind, setReportKind] = useState<'detailed' | 'emergency'>('detailed');
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [disasterOpen, setDisasterOpen] = useState(false);
   const [storyRegionId, setStoryRegionId] = useState<string | null>(null);
   const [lightbox, setLightbox] = useState<{ photos: StoryPhoto[]; index: number } | null>(null);
   const openPhoto = (photos: StoryPhoto[], index: number) => setLightbox({ photos, index });
@@ -200,6 +201,7 @@ function App() {
           mode={mode}
           onModeChange={(next) => {
             setMode(next);
+            setDisasterOpen(next === 'disaster');
             if (next !== 'report') setReportGeometry(null);
             if (next !== 'story') setStoryRegionId(null);
           }}
@@ -275,6 +277,9 @@ function App() {
               onConfirmGeneralLocation={() => setIsFormOpen(true)}
               lastSubmittedLocation={lastSubmittedLocation}
               mapMode={mapMode}
+              disasterMode={mode === 'disaster'}
+              disasterOpen={disasterOpen}
+              onToggleDisaster={setDisasterOpen}
               showReports={mode === 'report'}
               story={
                 mode === 'story'

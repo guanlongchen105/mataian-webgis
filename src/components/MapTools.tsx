@@ -1,7 +1,7 @@
 import { useEffect, useState, type Dispatch, type SetStateAction } from "react";
 import { CircleMarker, Marker, Polygon, Polyline, useMap, useMapEvents } from "react-leaflet";
 import L, { type Map as LeafletMap } from "leaflet";
-import { House, Layers, Locate, Minus, Plus, Ruler, X } from "lucide-react";
+import { House, Layers, Locate, Minus, Plus, Ruler, ShieldAlert, X } from "lucide-react";
 import { GUANGFU_BOUNDS } from "../lib/guangfu";
 
 export type MeasureKind = "distance" | "area";
@@ -158,6 +158,8 @@ export function MapToolbar({
   map,
   layersOpen,
   onToggleLayers,
+  disasterOpen,
+  onToggleDisaster,
   onLocate,
   isLocating,
   measureKind,
@@ -169,6 +171,8 @@ export function MapToolbar({
   map: LeafletMap | null;
   layersOpen: boolean;
   onToggleLayers: () => void;
+  disasterOpen?: boolean;
+  onToggleDisaster?: () => void;
   onLocate: () => void;
   isLocating: boolean;
   measureKind: MeasureKind | null;
@@ -188,6 +192,17 @@ export function MapToolbar({
           <button type="button" className={layersOpen ? "active" : ""} onClick={onToggleLayers} title="圖層" aria-pressed={layersOpen}>
             <Layers size={20} />
           </button>
+          {onToggleDisaster && (
+            <button
+              type="button"
+              className={disasterOpen ? "active" : ""}
+              onClick={onToggleDisaster}
+              title="災害防救面板（淹水潛勢／即時水情／防災避難）"
+              aria-pressed={Boolean(disasterOpen)}
+            >
+              <ShieldAlert size={20} />
+            </button>
+          )}
           <button type="button" onClick={() => map?.zoomIn()} title="放大">
             <Plus size={20} />
           </button>

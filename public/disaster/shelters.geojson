@@ -1,0 +1,1351 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-1891",
+        "official_seq": "1891",
+        "name": "紅葉社區活動中心",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "紅葉村",
+        "address": "1鄰9號",
+        "target_villages": "紅葉村",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "胡春花",
+        "manager_phone": "03-8871426",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3446,
+          23.4954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2069",
+        "official_seq": "2069",
+        "name": "馬遠社區活動中心",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "馬遠村",
+        "address": "1鄰5號",
+        "target_villages": "馬遠村",
+        "capacity": 120,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "溫秀瑛",
+        "manager_phone": "03-8811184",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.362553,
+          23.576867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2070",
+        "official_seq": "2070",
+        "name": "馬遠國民小學",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "馬遠村",
+        "address": "2鄰馬遠39號",
+        "target_villages": "馬遠村",
+        "capacity": 200,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "溫秀瑛",
+        "manager_phone": "03-8811184",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.361934,
+          23.576872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2117",
+        "official_seq": "2117",
+        "name": "光復自強外役監獄",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大全村",
+        "address": "建國路一段1號",
+        "target_villages": "大全村",
+        "capacity": 300,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "陳萬來",
+        "manager_phone": "03-8703914#310",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4125,
+          23.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2122",
+        "official_seq": "2122",
+        "name": "花東山琉璃禪寺",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大富村",
+        "address": "建國路一段 26之2號",
+        "target_villages": "大富村",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "簡進發",
+        "manager_phone": "03-8731340",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4162,
+          23.5992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2143",
+        "official_seq": "2143",
+        "name": "大富國小",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大富村",
+        "address": "明德路29巷12號",
+        "target_villages": "大富村.大豐村",
+        "capacity": 80,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "郭瑛忠",
+        "manager_phone": "03-8701049",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3909,
+          23.6073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2177",
+        "official_seq": "2177",
+        "name": "大興國小",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大興村",
+        "address": "民權街17號",
+        "target_villages": "大興村",
+        "capacity": 300,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "陳吉文",
+        "manager_phone": "03-8702987",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3982,
+          23.6323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2180",
+        "official_seq": "2180",
+        "name": "大興活動中心",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大興村",
+        "address": "民權街37號",
+        "target_villages": "大興村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "劉建榮",
+        "manager_phone": "03-8702216",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3942,
+          23.6338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2185",
+        "official_seq": "2185",
+        "name": "馬佛活動中心",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "西富村",
+        "address": "民有街51巷3-1號",
+        "target_villages": "西富村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "高有民",
+        "manager_phone": "03-8702206",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4295,
+          23.6362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2202",
+        "official_seq": "2202",
+        "name": "砂荖活動中心",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "南富村",
+        "address": "建國路二段39號",
+        "target_villages": "南富村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "吳福鍵",
+        "manager_phone": "03-8702206",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4512,
+          23.6419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2220",
+        "official_seq": "2220",
+        "name": "光復鄉立托兒所",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大全村",
+        "address": "中山路一段216巷8號",
+        "target_villages": "大全村.大進村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "羅彩和",
+        "manager_phone": "03-8705165",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4184,
+          23.6521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2227",
+        "official_seq": "2227",
+        "name": "西南活動中心",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "西富村",
+        "address": "中正路二段72巷14號",
+        "target_villages": "西富村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "劉貴滿",
+        "manager_phone": "03-8702923",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4494,
+          23.6584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2232",
+        "official_seq": "2232",
+        "name": "太巴塱國小",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "北富村",
+        "address": "中正路二段23號",
+        "target_villages": "北富村.西富村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "林萬男",
+        "manager_phone": "03-8701134#10",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4484,
+          23.6601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2236",
+        "official_seq": "2236",
+        "name": "大同活動中心",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大同村",
+        "address": "中正路一段370號",
+        "target_villages": "大同村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "吳張義",
+        "manager_phone": "03-8701180",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.431,
+          23.6633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2244",
+        "official_seq": "2244",
+        "name": "光復鄉公所",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大華村",
+        "address": "中華路257號",
+        "target_villages": "大安村、大華村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "黃微鈞",
+        "manager_phone": "03-8702206#239",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4233,
+          23.6694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2247",
+        "official_seq": "2247",
+        "name": "光復國中",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "大馬村",
+        "address": "林森路200號",
+        "target_villages": "大平村.大馬村.大同村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "葉淑貞",
+        "manager_phone": "03-8701027",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4248,
+          23.6705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2277",
+        "official_seq": "2277",
+        "name": "東富國小",
+        "county_town": "花蓮縣光復鄉",
+        "township": "光復鄉",
+        "village": "東富村",
+        "address": "東富路60號",
+        "target_villages": "東富村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "鄭金寶",
+        "manager_phone": "03-8701292",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4825,
+          23.6845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2293",
+        "official_seq": "2293",
+        "name": "馬太鞍社區活動中心",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "明利村",
+        "address": "5鄰75號",
+        "target_villages": "明利村",
+        "capacity": 80,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "許花麗",
+        "manager_phone": "03-8751114",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4018,
+          23.696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2323",
+        "official_seq": "2323",
+        "name": "明利社區活動中心",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "明利村",
+        "address": "2鄰34-8號",
+        "target_villages": "明利村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "許花麗",
+        "manager_phone": "03-8751114",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.412375,
+          23.704834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2337",
+        "official_seq": "2337",
+        "name": "長橋社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "長橋里",
+        "address": "長橋路4號",
+        "target_villages": "長橋里",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "董經碩",
+        "manager_phone": "03-8751131",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4195,
+          23.7097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2338",
+        "official_seq": "2338",
+        "name": "萬榮鄉立幼兒園",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "明利村",
+        "address": "1鄰13-3號",
+        "target_villages": "明利村",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "許花麗",
+        "manager_phone": "03-8751114",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.414808,
+          23.709766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2350",
+        "official_seq": "2350",
+        "name": "萬榮社區活動中心",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "萬榮村",
+        "address": "1鄰8號",
+        "target_villages": "萬榮村",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "陳如花",
+        "manager_phone": "03-8751497",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.410119,
+          23.714392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2357",
+        "official_seq": "2357",
+        "name": "森榮里辦公處",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "森榮里",
+        "address": "林森路113-1號",
+        "target_villages": "森榮里",
+        "capacity": 30,
+        "disaster_types": [
+          "水災"
+        ],
+        "manager_name": "董經碩",
+        "manager_phone": "03-8751926",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3972,
+          23.7176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2384",
+        "official_seq": "2384",
+        "name": "鳳信社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳信里",
+        "address": "中正路1段120巷24號",
+        "target_villages": "鳳信里",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "傅金棟",
+        "manager_phone": "03-8764212",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4434,
+          23.7297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2397",
+        "official_seq": "2397",
+        "name": "樂活會館",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳智里",
+        "address": "中華路2號",
+        "target_villages": "鳳義里、鳳信里、山興里、南平里",
+        "capacity": 150,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "詹芳雅",
+        "manager_phone": "03-8762771轉191",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.449348,
+          23.741218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2401",
+        "official_seq": "2401",
+        "name": "鳳林鎮藝文中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳智里",
+        "address": "中正路2段1號",
+        "target_villages": "鳳智里、山興里",
+        "capacity": 300,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "巫賢偉",
+        "manager_phone": "03-8762031#14",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4472,
+          23.7429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2403",
+        "official_seq": "2403",
+        "name": "鳳林國中進德堂",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳智里",
+        "address": "鳳林鎮光復路8號",
+        "target_villages": "鳳智里",
+        "capacity": 350,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "鍾孔麟",
+        "manager_phone": "03-8762021",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4488,
+          23.7439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2405",
+        "official_seq": "2405",
+        "name": "鳳林鎮公所",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳智里",
+        "address": "光華路124號",
+        "target_villages": "鳳智里",
+        "capacity": 80,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "蕭文龍",
+        "manager_phone": "03-8762772",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4518,
+          23.7447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2410",
+        "official_seq": "2410",
+        "name": "鳳禮,鳳智里活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳智里",
+        "address": "大同街7-1號",
+        "target_villages": "鳳智里、鳳禮里",
+        "capacity": 60,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "張燕春",
+        "manager_phone": "03-8763910",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.451,
+          23.746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2420",
+        "official_seq": "2420",
+        "name": "鳳義社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳義里",
+        "address": "鳳林鎮水源路56-2號",
+        "target_villages": "鳳義里",
+        "capacity": 50,
+        "disaster_types": [
+          "土石流"
+        ],
+        "manager_name": "傅金棟",
+        "manager_phone": "03-8763004",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4393,
+          23.7491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2422",
+        "official_seq": "2422",
+        "name": "鳳仁社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳仁里",
+        "address": "中華路111號",
+        "target_villages": "鳳仁里",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "劉清盛",
+        "manager_phone": "03-8763174",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.452,
+          23.7498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2429",
+        "official_seq": "2429",
+        "name": "鳳仁國小羽球館",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "鳳仁里",
+        "address": "鳳林鎮光復路94號",
+        "target_villages": "鳳仁里",
+        "capacity": 300,
+        "disaster_types": [
+          "水災",
+          "震災",
+          "土石流"
+        ],
+        "manager_name": "鍾肇憲",
+        "manager_phone": "03-8762201",
+        "indoor": true,
+        "outdoor": true,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4518,
+          23.7512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2433",
+        "official_seq": "2433",
+        "name": "大榮2村社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "大榮里",
+        "address": "復興路69號",
+        "target_villages": "大榮里",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "劉清盛",
+        "manager_phone": "03-8763419",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4676,
+          23.7523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2434",
+        "official_seq": "2434",
+        "name": "大榮1村社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "大榮里",
+        "address": "鳳林鎮大榮3路15號",
+        "target_villages": "大榮里",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "劉清盛",
+        "manager_phone": "03-8763419",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4676,
+          23.7523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2480",
+        "official_seq": "2480",
+        "name": "北林3村社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "北林里",
+        "address": "民和路1號",
+        "target_villages": "北林里",
+        "capacity": 50,
+        "disaster_types": [
+          "土石流"
+        ],
+        "manager_name": "戴佳明",
+        "manager_phone": "8761724",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.471,
+          23.7672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2505",
+        "official_seq": "2505",
+        "name": "南平社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "南平里",
+        "address": "自強路368-1號",
+        "target_villages": "南平里",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "江麗琴",
+        "manager_phone": "03-8771735",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4584,
+          23.7817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2509",
+        "official_seq": "2509",
+        "name": "見晴國民小學",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "見晴村",
+        "address": "7鄰89號",
+        "target_villages": "見晴村",
+        "capacity": 130,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "馬麗琴",
+        "manager_phone": "03-8771034",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.451955,
+          23.783512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2561",
+        "official_seq": "2561",
+        "name": "林榮社區活動中心",
+        "county_town": "花蓮縣鳳林鎮",
+        "township": "鳳林鎮",
+        "village": "林榮里",
+        "address": "永康路54號",
+        "target_villages": "林榮里",
+        "capacity": 50,
+        "disaster_types": [
+          "水災",
+          "土石流"
+        ],
+        "manager_name": "江麗琴",
+        "manager_phone": "03-8771014",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": false,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.45,
+          23.8035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2660",
+        "official_seq": "2660",
+        "name": "西林社區活動中心",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "西林村",
+        "address": "8鄰134號",
+        "target_villages": "西林村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "郭瑪利",
+        "manager_phone": "03-8771524",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.342737,
+          23.855288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "shelter_id": "nfa-2668",
+        "official_seq": "2668",
+        "name": "西林天主堂",
+        "county_town": "花蓮縣萬榮鄉",
+        "township": "萬榮鄉",
+        "village": "西林村",
+        "address": "7鄰103號",
+        "target_villages": "西林村",
+        "capacity": 100,
+        "disaster_types": [
+          "水災",
+          "土石流",
+          "海嘯"
+        ],
+        "manager_name": "郭瑪利",
+        "manager_phone": "03-8771524",
+        "indoor": true,
+        "outdoor": false,
+        "accessible_for_vulnerable": true,
+        "source": "內政部消防署避難收容處所點位檔（政府資料開放平臺 dataset/73242）",
+        "plan_version": "消防署公開點位檔（待與花蓮縣政府／鄉鎮公所最新版堰塞湖收容計畫複核）",
+        "verified_status": "official_open_data"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3593,
+          23.8576
+        ]
+      }
+    }
+  ]
+}
