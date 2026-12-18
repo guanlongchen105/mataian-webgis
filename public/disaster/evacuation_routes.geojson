@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "官方疏散路線",
+    "status": "尚未取得最新版官方向量資料",
+    "note": "向花蓮縣政府、光復鄉公所取得最新版堰塞湖避難疏散收容計畫後，以 QGIS 數化並經地方防災人員查核，再匯出 EPSG:4326 GeoJSON 取代本檔。每條路線請填 route_id、village、route_name、route_type（主要／替代）、destination_id、disaster_type、source、plan_version、verified_at、status。verified_at 空白的路線在地圖上以虛線顯示並提示未查核。"
+  },
+  "features": []
+}

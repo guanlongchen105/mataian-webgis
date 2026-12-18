@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "堰塞湖警戒範圍",
+    "status": "尚未取得",
+    "note": "取得國土測繪中心或花蓮縣政府公告的警戒範圍向量資料後填入（EPSG:4326）。建議欄位：name、level、source、published_at。"
+  },
+  "features": []
+}

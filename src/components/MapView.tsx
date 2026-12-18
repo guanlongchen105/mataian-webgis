@@ -23,6 +23,9 @@ import { GUANGFU_BOUNDS } from "../lib/guangfu";
 import LayerPanel, { type LayerOption, type OverlayState } from "./LayerPanel";
 import { StoryLayer, type OpenPhoto } from "./StoryMap";
 import type { StoryRegion } from "../types/story";
+import { useDisasterController } from "../hooks/useDisasterController";
+import DisasterLayers from "./disaster/DisasterLayers";
+import DisasterPanel, { FloodMapLegend } from "./disaster/DisasterPanel";
 
 const normalizeAddress = (addr: string) => {
   return addr
@@ -78,6 +81,8 @@ type MapViewProps = {
     onSelect: (id: string) => void;
     onOpenPhoto: OpenPhoto;
   } | null;
+  /** 災害防救模式：淹水潛勢、即時水情、防災避難 */
+  disasterActive?: boolean;
 };
 
 const createCustomIcon = (type: "default" | "pulse" | "bounce") => {
@@ -148,20 +153,30 @@ const BASE_LAYERS: LayerOption[] = [
 ];
 
 const OVERLAYS: (LayerOption & { on: boolean })[] = [
-  { id: "guangfu", name: "光復鄉界", on: false, legend: { color: "#000000", dashed: true } },
-  { id: "town", name: "鄉鎮市區界 (國土測繪服務雲)", on: false },
-  { id: "village", name: "村里界 (國土測繪服務雲)", on: false },
-  { id: "landsect", name: "段籍圖-段界 (國土測繪服務雲)", on: false },
-  { id: "dikeLand", name: "堤防用地範圍線", on: true, legend: { color: "#ef4444", fill: "rgba(239, 68, 68, 0.2)" } },
-  { id: "governance", name: "治理計畫線", on: true, legend: { color: "#f59e0b" } },
-  { id: "backwater", name: "背水堤範圍", on: true, legend: { color: "#06b6d4", fill: "rgba(6, 182, 212, 0.25)" } },
-  { id: "reserve", name: "原住民保留地(萬榮.鳳林.光復)(113年資料)", on: false, legend: { color: "#d97706", fill: "rgba(245, 158, 11, 0.8)" } },
-  { id: "taisugar", name: "台糖公司可供釋出土地 (花蓮縣)", on: false, legend: { color: "#059669", fill: "rgba(16, 185, 129, 0.5)" } },
-  { id: "nationalLand", name: "花蓮縣公有土地(含屬性資料)", on: false, legend: { color: "#1d4ed8", fill: "rgba(59, 130, 246, 0.4)" } },
-  { id: "cadastral", name: "花蓮縣光復鄉地籍圖(107年資料)", on: false },
-  { id: "fenglinCadastral", name: "花蓮縣鳳林鎮地籍圖", on: false },
-  { id: "landOpendata", name: "公有土地圖層 (國土測繪服務雲)", on: false },
-  { id: "upZone", name: "都市計畫土地使用分區圖", on: false },
+  { id: "guangfu", name: "光復鄉界", on: false, category: "boundary", legend: { color: "#000000", dashed: true } },
+  { id: "town", name: "鄉鎮市區界 (國土測繪服務雲)", on: false, category: "boundary" },
+  { id: "village", name: "村里界 (國土測繪服務雲)", on: false, category: "boundary" },
+  { id: "landsect", name: "段籍圖-段界 (國土測繪服務雲)", on: false, category: "boundary" },
+  { id: "dikeLand", name: "堤防用地範圍線", on: true, category: "river", legend: { color: "#ef4444", fill: "rgba(239, 68, 68, 0.2)" } },
+  { id: "governance", name: "治理計畫線", on: true, category: "river", legend: { color: "#f59e0b" } },
+  { id: "backwater", name: "背水堤範圍", on: true, category: "river", legend: { color: "#06b6d4", fill: "rgba(6, 182, 212, 0.25)" } },
+  { id: "reserve", name: "原住民保留地(萬榮.鳳林.光復)(113年資料)", on: false, category: "land", legend: { color: "#d97706", fill: "rgba(245, 158, 11, 0.8)" } },
+  { id: "taisugar", name: "台糖公司可供釋出土地 (花蓮縣)", on: false, category: "land", legend: { color: "#059669", fill: "rgba(16, 185, 129, 0.5)" } },
+  { id: "nationalLand", name: "花蓮縣公有土地(含屬性資料)", on: false, category: "land", legend: { color: "#1d4ed8", fill: "rgba(59, 130, 246, 0.4)" } },
+  { id: "landOpendata", name: "公有土地圖層 (國土測繪服務雲)", on: false, category: "land" },
+  { id: "upZone", name: "都市計畫土地使用分區圖", on: false, category: "land" },
+  { id: "cadastral", name: "花蓮縣光復鄉地籍圖(107年資料)", on: false, category: "cadastral" },
+  { id: "fenglinCadastral", name: "花蓮縣鳳林鎮地籍圖", on: false, category: "cadastral" },
+];
+
+// 災害防救「淹水潛勢」可一鍵套疊的既有圖層
+const FLOOD_COMPANION_OVERLAYS: { id: string; label: string }[] = [
+  { id: "governance", label: "治理計畫線" },
+  { id: "dikeLand", label: "堤防用地範圍線" },
+  { id: "cadastral", label: "光復鄉地籍圖" },
+  { id: "fenglinCadastral", label: "鳳林鎮地籍圖" },
+  { id: "village", label: "村里界" },
+  { id: "reserve", label: "原住民保留地" },
 ];
 
 const INITIAL_OVERLAY_STATE: OverlayState = Object.fromEntries(
@@ -303,7 +318,16 @@ function MapView({
   hideDrawHint = false,
   showReports,
   story,
+  disasterActive = false,
 }: MapViewProps) {
+  const disaster = useDisasterController({ active: disasterActive, reports });
+  const { tab: disasterTab, setRefPoint: setDisasterRefPoint, queryFloodAt } = disaster;
+  // 災害防救模式下，搜尋地址或定位後直接拿來查淹水潛勢或找最近收容處所
+  const applyDisasterPoint = (lat: number, lng: number, source: "search" | "locate") => {
+    if (!disasterActive) return;
+    if (disasterTab === "flood") queryFloodAt(lat, lng);
+    else setDisasterRefPoint({ lat, lng, source });
+  };
   const [searchQuery, setSearchQuery] = useState("");
   const [isSearching, setIsSearching] = useState(false);
   const [mapCenter, setMapCenter] = useState<[number, number] | null>(null);
@@ -428,6 +452,7 @@ function MapView({
         const { latitude, longitude } = position.coords;
         setMapCenter([latitude, longitude]);
         onSelectLocation({ lat: latitude, lng: longitude });
+        applyDisasterPoint(latitude, longitude, "locate");
         setIsLocating(false);
       },
       (error) => {
@@ -477,6 +502,7 @@ function MapView({
       if (localMatch) {
         setMapCenter([localMatch.y, localMatch.x]);
         onSelectLocation({ lat: localMatch.y, lng: localMatch.x });
+        applyDisasterPoint(localMatch.y, localMatch.x, "search");
         setIsSearching(false);
         return;
       }
@@ -502,6 +528,7 @@ function MapView({
           const { lat, lng } = data.results[0].geometry.location;
           setMapCenter([lat, lng]);
           onSelectLocation({ lat, lng });
+          applyDisasterPoint(lat, lng, "search");
           setIsSearching(false);
           return;
         } else if (data.status === "REQUEST_DENIED") {
@@ -526,6 +553,7 @@ function MapView({
         const lng = parseFloat(osmData[0].lon);
         setMapCenter([lat, lng]);
         onSelectLocation({ lat, lng });
+        applyDisasterPoint(lat, lng, "search");
       } else {
         alert("找不到此地址，請確認輸入是否有誤。如果輸入的是地標，請嘗試輸入更完整的地址。");
       }
@@ -704,14 +732,26 @@ function MapView({
   );
 
   return (
-    <div className={`map-view${layersOpen ? " layers-open" : ""}${measureKind ? " measuring" : ""}`}>
+    <div
+      className={`map-view${layersOpen ? " layers-open" : ""}${measureKind ? " measuring" : ""}${
+        disasterActive ? ` disaster-mode disaster-${disasterTab}` : ""
+      }`}
+    >
       <div className="map-search-bar">
         <input
           type="text"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           onKeyDown={handleKeyDown}
-          placeholder="搜尋地址"
+          placeholder={
+            disasterActive
+              ? disasterTab === "flood"
+                ? "搜尋地址，查詢淹水潛勢"
+                : disasterTab === "evacuation"
+                  ? "搜尋地址，找最近收容處所"
+                  : "搜尋地址"
+              : "搜尋地址、門牌"
+          }
           aria-label="搜尋地址"
         />
         <button
@@ -1338,7 +1378,19 @@ function MapView({
               onOpenPhoto={story.onOpenPhoto}
             />
           )}
+          {disasterActive && <DisasterLayers ctrl={disaster} />}
         </MapContainer>
+
+        {disasterActive && (
+          <>
+            <DisasterPanel
+              ctrl={disaster}
+              overlays={FLOOD_COMPANION_OVERLAYS.map((o) => ({ ...o, on: overlayState[o.id].on }))}
+              onToggleOverlay={(id, on) => setOverlayState((prev) => ({ ...prev, [id]: { ...prev[id], on } }))}
+            />
+            <FloodMapLegend ctrl={disaster} />
+          </>
+        )}
 
         <MapToolbar
           map={map}

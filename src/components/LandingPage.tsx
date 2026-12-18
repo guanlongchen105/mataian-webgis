@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { ChevronDown, ClipboardList, Map, MapPin, BookOpen } from "lucide-react";
+import { ChevronDown, ClipboardList, Map, MapPin, BookOpen, ShieldAlert, TriangleAlert } from "lucide-react";
 
 type LandingPageProps = {
   onEnterGeneral: () => void;
   onEnterInstant: () => void;
+  onEnterDisaster: () => void;
   reportCount: number;
 };
 
@@ -20,10 +21,18 @@ const FAQ_LIST = [
     q: "我如果不在現場，可以幫忙回報嗎？",
     a: "可以！只要您有獲得部落親友的確切受災照片與位置描述，您可以在地圖選點時，將點位精準定位在受災親友的房舍或農地上，並在描述中說明狀況，同樣能為部落共創防災圖資貢獻一份力量。",
   },
+  {
+    q: "「災害防救」的淹水潛勢圖，代表我家一定會淹水嗎？",
+    a: "不一定。淹水潛勢圖是水利署依不同降雨情境（例如 24 小時累積 350 毫米）模擬可能淹水的範圍與深度，不是堰塞湖潰決或溢流的模擬，也不代表現在正在淹水。它適合用來了解住家在大雨時的相對風險、提早準備；實際的警戒與撤離，請以水利署、氣象署及花蓮縣政府、鄉鎮公所發布的訊息為準。",
+  },
+  {
+    q: "即時水情的資料多久更新？「未達警戒」是不是就安全？",
+    a: "水位資料來自水利署開放資料，網站每 5 分鐘自動重新讀取，並依「觀測時間」判斷是正常更新、延遲或中斷。警戒判斷使用各水位站的官方警戒水位。即時資料是未經檢核的原始觀測，「未達警戒」不代表安全，仍請隨時留意官方警報。",
+  },
 ];
 
 /** 「關於」頁：專案緣起、功能介紹、常見問題與團隊介紹（樣式依《視覺設計指南》） */
-export default function LandingPage({ onEnterGeneral, onEnterInstant, reportCount }: LandingPageProps) {
+export default function LandingPage({ onEnterGeneral, onEnterInstant, onEnterDisaster, reportCount }: LandingPageProps) {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
 
   return (
@@ -56,6 +65,10 @@ export default function LandingPage({ onEnterGeneral, onEnterInstant, reportCoun
             <button type="button" className="about-btn" onClick={onEnterInstant}>
               進入即時災情填報
             </button>
+            <button type="button" className="about-btn" onClick={onEnterDisaster}>
+              <ShieldAlert size={18} aria-hidden="true" />
+              查看災害防救資訊
+            </button>
           </div>
           <p className="about-count">
             社群累計共創 <strong>{reportCount}</strong> 筆災情
@@ -85,6 +98,23 @@ export default function LandingPage({ onEnterGeneral, onEnterInstant, reportCoun
               <p className="about-card-note">
                 <MapPin size={14} />
                 兩種回報都可以標記單一地點，或在地圖上圈出受災範圍。
+              </p>
+            </article>
+            <article className="about-card">
+              <ShieldAlert size={22} />
+              <h3>災害防救</h3>
+              <p>
+                <strong>淹水潛勢</strong>：切換水利署 10 種降雨情境的淹水潛勢圖，點地圖即可查詢該處在各情境下的可能淹水深度，並可套疊地籍與治理計畫線。
+              </p>
+              <p>
+                <strong>即時水情</strong>：馬太鞍溪、萬里溪、花蓮溪的即時水位與官方警戒值比較、上游集水區降雨與 24 小時趨勢。
+              </p>
+              <p>
+                <strong>防災避難</strong>：消防署公告的收容處所，可依村里、災害類別篩選，或由目前位置找最近的收容處所。
+              </p>
+              <p className="about-card-note">
+                <TriangleAlert size={14} />
+                潛勢圖為模擬結果、距離為直線距離；實際撤離以官方指示為準。
               </p>
             </article>
             <article className="about-card">
@@ -128,7 +158,7 @@ export default function LandingPage({ onEnterGeneral, onEnterInstant, reportCoun
           <h2>政大國土服務團</h2>
           <p>我們是來自政治大學的學生社團，我們致力於將學術所學投入社會實踐，希望為部落的土地與安全盡一份心力。</p>
           <p className="about-meta">
-            系統版本 v2.0（地圖優先改版）｜最後更新：2026-11-25｜開發團隊：
+            系統版本 v2.1（新增災害防救模組）｜最後更新：2026-12-16｜開發團隊：
             <a href="https://www.facebook.com/NCCULUPMCLUB/" target="_blank" rel="noopener noreferrer">
               政大國土服務團
             </a>{" "}

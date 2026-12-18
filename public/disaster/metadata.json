@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-16",
+  "layers": {
+    "shelters.geojson": {
+      "source": "內政部消防署 避難收容處所點位檔",
+      "url": "https://data.gov.tw/dataset/73242",
+      "process": "scripts/process_disaster_data.mjs",
+      "filter": "花蓮縣光復鄉、鳳林鎮、萬榮鄉",
+      "privacy": "已移除管理人姓名與電話",
+      "verified_with_local_plan": false
+    },
+    "evacuation_routes.geojson": { "status": "待取得官方最新版向量資料" },
+    "assembly_points.geojson": { "status": "待取得" },
+    "warning_zones.geojson": { "status": "待取得" }
+  },
+  "services": {
+    "flood_scenarios": "https://maps.wra.gov.tw/arcgis/rest/services/WMS/GIC_WMS/MapServer（10 種降雨情境，圖層 107–116）",
+    "water_level": "https://opendata.wra.gov.tw/api/v2/73c4c3de-4045-4765-abeb-89f9f9cd5ff0",
+    "upstream_rain": "https://opendata.wra.gov.tw/api/v2/01a17b56-ba21-72cd-ae77-3d058fe5680f",
+    "station_info": "https://opendata.wra.gov.tw/api/v2/c4acc691-7416-40ca-9464-292c0c00da92"
+  }
+}

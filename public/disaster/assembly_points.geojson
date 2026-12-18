@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "集合點",
+    "status": "尚未取得",
+    "note": "取得官方疏散計畫中的集合點後填入。建議欄位：id、name、village、disaster_type、source、plan_version、verified_at。"
+  },
+  "features": []
+}

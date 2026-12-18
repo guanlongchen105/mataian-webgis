@@ -1,0 +1,1369 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "避難收容處所（光復鄉、鳳林鎮、萬榮鄉）",
+  "source": "內政部消防署 避難收容處所點位檔",
+  "source_url": "https://data.gov.tw/dataset/73242",
+  "fetched_at": "2026-12-16",
+  "note": "開設狀態未介接，一律標示「未確認」；未確認不代表關閉。已移除管理人姓名與電話。須與地方政府最新版收容計畫核對。"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4125,
+     23.598
+    ]
+   },
+   "properties": {
+    "id": "nfa-2117",
+    "name": "光復自強外役監獄",
+    "town": "光復鄉",
+    "village": "大全村",
+    "address": "花蓮縣光復鄉大全村建國路一段1號",
+    "capacity": 300,
+    "served_villages": [
+     "大全村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4184,
+     23.6521
+    ]
+   },
+   "properties": {
+    "id": "nfa-2220",
+    "name": "光復鄉立托兒所",
+    "town": "光復鄉",
+    "village": "大全村",
+    "address": "花蓮縣光復鄉大全村中山路一段216巷8號",
+    "capacity": 100,
+    "served_villages": [
+     "大全村",
+     "大進村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.431,
+     23.6633
+    ]
+   },
+   "properties": {
+    "id": "nfa-2236",
+    "name": "大同活動中心",
+    "town": "光復鄉",
+    "village": "大同村",
+    "address": "花蓮縣光復鄉大同村中正路一段370號",
+    "capacity": 100,
+    "served_villages": [
+     "大同村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4248,
+     23.6705
+    ]
+   },
+   "properties": {
+    "id": "nfa-2247",
+    "name": "光復國中",
+    "town": "光復鄉",
+    "village": "大馬村",
+    "address": "花蓮縣光復鄉大馬村林森路200號",
+    "capacity": 100,
+    "served_villages": [
+     "大平村",
+     "大馬村",
+     "大同村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4162,
+     23.5992
+    ]
+   },
+   "properties": {
+    "id": "nfa-2122",
+    "name": "花東山琉璃禪寺",
+    "town": "光復鄉",
+    "village": "大富村",
+    "address": "花蓮縣光復鄉大富村建國路一段 26之2號",
+    "capacity": 50,
+    "served_villages": [
+     "大富村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3909,
+     23.6073
+    ]
+   },
+   "properties": {
+    "id": "nfa-2143",
+    "name": "大富國小",
+    "town": "光復鄉",
+    "village": "大富村",
+    "address": "花蓮縣光復鄉大富村明德路29巷12號",
+    "capacity": 80,
+    "served_villages": [
+     "大富村",
+     "大豐村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4233,
+     23.6694
+    ]
+   },
+   "properties": {
+    "id": "nfa-2244",
+    "name": "光復鄉公所",
+    "town": "光復鄉",
+    "village": "大華村",
+    "address": "花蓮縣光復鄉大華村中華路257號",
+    "capacity": 100,
+    "served_villages": [
+     "大安村",
+     "大華村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3982,
+     23.6323
+    ]
+   },
+   "properties": {
+    "id": "nfa-2177",
+    "name": "大興國小",
+    "town": "光復鄉",
+    "village": "大興村",
+    "address": "花蓮縣光復鄉大興村民權街17號",
+    "capacity": 300,
+    "served_villages": [
+     "大興村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3942,
+     23.6338
+    ]
+   },
+   "properties": {
+    "id": "nfa-2180",
+    "name": "大興活動中心",
+    "town": "光復鄉",
+    "village": "大興村",
+    "address": "花蓮縣光復鄉大興村民權街37號",
+    "capacity": 100,
+    "served_villages": [
+     "大興村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4484,
+     23.6601
+    ]
+   },
+   "properties": {
+    "id": "nfa-2232",
+    "name": "太巴塱國小",
+    "town": "光復鄉",
+    "village": "北富村",
+    "address": "花蓮縣光復鄉北富村中正路二段23號",
+    "capacity": 100,
+    "served_villages": [
+     "北富村",
+     "西富村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4295,
+     23.6362
+    ]
+   },
+   "properties": {
+    "id": "nfa-2185",
+    "name": "馬佛活動中心",
+    "town": "光復鄉",
+    "village": "西富村",
+    "address": "花蓮縣光復鄉西富村民有街51巷3-1號",
+    "capacity": 100,
+    "served_villages": [
+     "西富村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4494,
+     23.6584
+    ]
+   },
+   "properties": {
+    "id": "nfa-2227",
+    "name": "西南活動中心",
+    "town": "光復鄉",
+    "village": "西富村",
+    "address": "花蓮縣光復鄉西富村中正路二段72巷14號",
+    "capacity": 100,
+    "served_villages": [
+     "西富村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4825,
+     23.6845
+    ]
+   },
+   "properties": {
+    "id": "nfa-2277",
+    "name": "東富國小",
+    "town": "光復鄉",
+    "village": "東富村",
+    "address": "花蓮縣光復鄉東富村東富路60號",
+    "capacity": 100,
+    "served_villages": [
+     "東富村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4512,
+     23.6419
+    ]
+   },
+   "properties": {
+    "id": "nfa-2202",
+    "name": "砂荖活動中心",
+    "town": "光復鄉",
+    "village": "南富村",
+    "address": "花蓮縣光復鄉南富村建國路二段39號",
+    "capacity": 100,
+    "served_villages": [
+     "南富村"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4676,
+     23.7523
+    ]
+   },
+   "properties": {
+    "id": "nfa-2433",
+    "name": "大榮2村社區活動中心",
+    "town": "鳳林鎮",
+    "village": "大榮里",
+    "address": "花蓮縣鳳林鎮大榮里復興路69號",
+    "capacity": 50,
+    "served_villages": [
+     "大榮里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4676,
+     23.7523
+    ]
+   },
+   "properties": {
+    "id": "nfa-2434",
+    "name": "大榮1村社區活動中心",
+    "town": "鳳林鎮",
+    "village": "大榮里",
+    "address": "花蓮縣鳳林鎮大榮里鳳林鎮大榮3路15號",
+    "capacity": 50,
+    "served_villages": [
+     "大榮里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.471,
+     23.7672
+    ]
+   },
+   "properties": {
+    "id": "nfa-2480",
+    "name": "北林3村社區活動中心",
+    "town": "鳳林鎮",
+    "village": "北林里",
+    "address": "花蓮縣鳳林鎮北林里民和路1號",
+    "capacity": 50,
+    "served_villages": [
+     "北林里"
+    ],
+    "hazards": [
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.45,
+     23.8035
+    ]
+   },
+   "properties": {
+    "id": "nfa-2561",
+    "name": "林榮社區活動中心",
+    "town": "鳳林鎮",
+    "village": "林榮里",
+    "address": "花蓮縣鳳林鎮林榮里永康路54號",
+    "capacity": 50,
+    "served_villages": [
+     "林榮里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4195,
+     23.7097
+    ]
+   },
+   "properties": {
+    "id": "nfa-2337",
+    "name": "長橋社區活動中心",
+    "town": "鳳林鎮",
+    "village": "長橋里",
+    "address": "花蓮縣鳳林鎮長橋里長橋路4號",
+    "capacity": 50,
+    "served_villages": [
+     "長橋里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4584,
+     23.7817
+    ]
+   },
+   "properties": {
+    "id": "nfa-2505",
+    "name": "南平社區活動中心",
+    "town": "鳳林鎮",
+    "village": "南平里",
+    "address": "花蓮縣鳳林鎮南平里自強路368-1號",
+    "capacity": 50,
+    "served_villages": [
+     "南平里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3972,
+     23.7176
+    ]
+   },
+   "properties": {
+    "id": "nfa-2357",
+    "name": "森榮里辦公處",
+    "town": "鳳林鎮",
+    "village": "森榮里",
+    "address": "花蓮縣鳳林鎮森榮里林森路113-1號",
+    "capacity": 30,
+    "served_villages": [
+     "森榮里"
+    ],
+    "hazards": [
+     "水災"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.452,
+     23.7498
+    ]
+   },
+   "properties": {
+    "id": "nfa-2422",
+    "name": "鳳仁社區活動中心",
+    "town": "鳳林鎮",
+    "village": "鳳仁里",
+    "address": "花蓮縣鳳林鎮鳳仁里中華路111號",
+    "capacity": 50,
+    "served_villages": [
+     "鳳仁里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4518,
+     23.7512
+    ]
+   },
+   "properties": {
+    "id": "nfa-2429",
+    "name": "鳳仁國小羽球館",
+    "town": "鳳林鎮",
+    "village": "鳳仁里",
+    "address": "花蓮縣鳳林鎮鳳仁里鳳林鎮光復路94號",
+    "capacity": 300,
+    "served_villages": [
+     "鳳仁里"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4434,
+     23.7297
+    ]
+   },
+   "properties": {
+    "id": "nfa-2384",
+    "name": "鳳信社區活動中心",
+    "town": "鳳林鎮",
+    "village": "鳳信里",
+    "address": "花蓮縣鳳林鎮鳳信里中正路1段120巷24號",
+    "capacity": 50,
+    "served_villages": [
+     "鳳信里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.449348,
+     23.741218
+    ]
+   },
+   "properties": {
+    "id": "nfa-2397",
+    "name": "樂活會館",
+    "town": "鳳林鎮",
+    "village": "鳳智里",
+    "address": "花蓮縣鳳林鎮鳳智里中華路2號",
+    "capacity": 150,
+    "served_villages": [
+     "鳳義里",
+     "鳳信里",
+     "山興里",
+     "南平里"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4472,
+     23.7429
+    ]
+   },
+   "properties": {
+    "id": "nfa-2401",
+    "name": "鳳林鎮藝文中心",
+    "town": "鳳林鎮",
+    "village": "鳳智里",
+    "address": "花蓮縣鳳林鎮鳳智里中正路2段1號",
+    "capacity": 300,
+    "served_villages": [
+     "鳳智里",
+     "山興里"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4488,
+     23.7439
+    ]
+   },
+   "properties": {
+    "id": "nfa-2403",
+    "name": "鳳林國中進德堂",
+    "town": "鳳林鎮",
+    "village": "鳳智里",
+    "address": "花蓮縣鳳林鎮鳳智里鳳林鎮光復路8號",
+    "capacity": 350,
+    "served_villages": [
+     "鳳智里"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": true,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4518,
+     23.7447
+    ]
+   },
+   "properties": {
+    "id": "nfa-2405",
+    "name": "鳳林鎮公所",
+    "town": "鳳林鎮",
+    "village": "鳳智里",
+    "address": "花蓮縣鳳林鎮鳳智里光華路124號",
+    "capacity": 80,
+    "served_villages": [
+     "鳳智里"
+    ],
+    "hazards": [
+     "水災",
+     "震災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.451,
+     23.746
+    ]
+   },
+   "properties": {
+    "id": "nfa-2410",
+    "name": "鳳禮,鳳智里活動中心",
+    "town": "鳳林鎮",
+    "village": "鳳智里",
+    "address": "花蓮縣鳳林鎮鳳智里大同街7-1號",
+    "capacity": 60,
+    "served_villages": [
+     "鳳智里",
+     "鳳禮里"
+    ],
+    "hazards": [
+     "水災",
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4393,
+     23.7491
+    ]
+   },
+   "properties": {
+    "id": "nfa-2420",
+    "name": "鳳義社區活動中心",
+    "town": "鳳林鎮",
+    "village": "鳳義里",
+    "address": "花蓮縣鳳林鎮鳳義里鳳林鎮水源路56-2號",
+    "capacity": 50,
+    "served_villages": [
+     "鳳義里"
+    ],
+    "hazards": [
+     "土石流"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": false,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.342737,
+     23.855288
+    ]
+   },
+   "properties": {
+    "id": "nfa-2660",
+    "name": "西林社區活動中心",
+    "town": "萬榮鄉",
+    "village": "西林村",
+    "address": "花蓮縣萬榮鄉西林村8鄰134號",
+    "capacity": 100,
+    "served_villages": [
+     "西林村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3593,
+     23.8576
+    ]
+   },
+   "properties": {
+    "id": "nfa-2668",
+    "name": "西林天主堂",
+    "town": "萬榮鄉",
+    "village": "西林村",
+    "address": "花蓮縣萬榮鄉西林村7鄰103號",
+    "capacity": 100,
+    "served_villages": [
+     "西林村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.451955,
+     23.783512
+    ]
+   },
+   "properties": {
+    "id": "nfa-2509",
+    "name": "見晴國民小學",
+    "town": "萬榮鄉",
+    "village": "見晴村",
+    "address": "花蓮縣萬榮鄉見晴村7鄰89號",
+    "capacity": 130,
+    "served_villages": [
+     "見晴村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4018,
+     23.696
+    ]
+   },
+   "properties": {
+    "id": "nfa-2293",
+    "name": "馬太鞍社區活動中心",
+    "town": "萬榮鄉",
+    "village": "明利村",
+    "address": "花蓮縣萬榮鄉明利村5鄰75號",
+    "capacity": 80,
+    "served_villages": [
+     "明利村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.412375,
+     23.704834
+    ]
+   },
+   "properties": {
+    "id": "nfa-2323",
+    "name": "明利社區活動中心",
+    "town": "萬榮鄉",
+    "village": "明利村",
+    "address": "花蓮縣萬榮鄉明利村2鄰34-8號",
+    "capacity": 100,
+    "served_villages": [
+     "明利村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.414808,
+     23.709766
+    ]
+   },
+   "properties": {
+    "id": "nfa-2338",
+    "name": "萬榮鄉立幼兒園",
+    "town": "萬榮鄉",
+    "village": "明利村",
+    "address": "花蓮縣萬榮鄉明利村1鄰13-3號",
+    "capacity": 50,
+    "served_villages": [
+     "明利村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.3446,
+     23.4954
+    ]
+   },
+   "properties": {
+    "id": "nfa-1891",
+    "name": "紅葉社區活動中心",
+    "town": "萬榮鄉",
+    "village": "紅葉村",
+    "address": "花蓮縣萬榮鄉紅葉村1鄰9號",
+    "capacity": 50,
+    "served_villages": [
+     "紅葉村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.362553,
+     23.576867
+    ]
+   },
+   "properties": {
+    "id": "nfa-2069",
+    "name": "馬遠社區活動中心",
+    "town": "萬榮鄉",
+    "village": "馬遠村",
+    "address": "花蓮縣萬榮鄉馬遠村1鄰5號",
+    "capacity": 120,
+    "served_villages": [
+     "馬遠村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.361934,
+     23.576872
+    ]
+   },
+   "properties": {
+    "id": "nfa-2070",
+    "name": "馬遠國民小學",
+    "town": "萬榮鄉",
+    "village": "馬遠村",
+    "address": "花蓮縣萬榮鄉馬遠村2鄰馬遠39號",
+    "capacity": 200,
+    "served_villages": [
+     "馬遠村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.410119,
+     23.714392
+    ]
+   },
+   "properties": {
+    "id": "nfa-2350",
+    "name": "萬榮社區活動中心",
+    "town": "萬榮鄉",
+    "village": "萬榮村",
+    "address": "花蓮縣萬榮鄉萬榮村1鄰8號",
+    "capacity": 50,
+    "served_villages": [
+     "萬榮村"
+    ],
+    "hazards": [
+     "水災",
+     "土石流",
+     "海嘯"
+    ],
+    "indoor": true,
+    "outdoor": false,
+    "vulnerable_friendly": true,
+    "source": "內政部消防署 避難收容處所點位檔",
+    "source_url": "https://data.gov.tw/dataset/73242",
+    "fetched_at": "2026-12-16",
+    "verified_at": null,
+    "open_status": "未確認"
+   }
+  }
+ ]
+}

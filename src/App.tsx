@@ -3,7 +3,7 @@ import { Map, FileText, X, MapPin, Pentagon } from "lucide-react";
 import ReportForm from "./components/ReportForm";
 import MapView from "./components/MapView";
 import type { Report } from "./types/report";
-import { supabase } from "./lib/supabase";
+import { isSupabaseConfigured, supabase } from "./lib/supabase";
 import SuccessModal from "./components/SuccessModal";
 import LandingPage from "./components/LandingPage";
 import AppHeader, { type AppMode } from "./components/AppHeader";
@@ -112,6 +112,10 @@ function App() {
 
   useEffect(() => {
     const fetchReports = async () => {
+      if (!isSupabaseConfigured) {
+        setLoading(false);
+        return;
+      }
       setLoading(true);
 
       const { data, error } = await supabase
@@ -281,6 +285,7 @@ function App() {
                   ? { regions: STORY_REGIONS, selectedId: storyRegionId, onSelect: setStoryRegionId, onOpenPhoto: openPhoto }
                   : null
               }
+              disasterActive={mode === 'disaster'}
               onPolygonConfirm={(polygonPoints) => {
                 setInstantPolygon(polygonPoints);
                 setIsFormOpen(true);
@@ -342,6 +347,11 @@ function App() {
           <LandingPage
             onEnterGeneral={() => enterReport('detailed')}
             onEnterInstant={() => enterReport('emergency')}
+            onEnterDisaster={() => {
+              setMode('disaster');
+              setReportGeometry(null);
+              setAboutOpen(false);
+            }}
             reportCount={reports.length}
           />
         </div>

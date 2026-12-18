@@ -22,6 +22,13 @@
 ### 即時災情填報
 回報道路中斷、積水、危險區域等需要提醒其他人注意的地點。可以標記單一點位，也可以在地圖上畫出多邊形的受災範圍。
 
+### 災害防救
+網站上方「災害防救」模式，分三個分頁。資料來源、設計原則與後端部署見 [`docs/disaster-module.md`](docs/disaster-module.md)。
+
+- **淹水潛勢**：切換水利署 10 種降雨情境（6／12／24 小時）的淹水潛勢圖，可調透明度、套疊治理計畫線與地籍圖；點地圖可查該點在 10 種情境下的可能淹水深度。這是降雨情境模擬，不是堰塞湖溢流模擬，也不是即時淹水範圍。
+- **即時水情**：馬太鞍溪、萬里溪、花蓮溪等 6 個水利署水位站的最新水位、與官方警戒水位比較、觀測時間與資料新鮮度，以及上游集水區雨量。每 5 分鐘自動更新。
+- **防災避難**：消防署公告的 40 處避難收容處所，可依鄉鎮、村里、適用災害、避難弱者篩選，用目前位置或地圖點選找最近的收容處所（直線距離）。同時顯示民眾回報的道路中斷、積水等即時災情。
+
 ### LINE 回報（原型）
 居民可以直接在團隊的 LINE 官方帳號回報：傳位置、拍照、按按鈕選受災情況，也可以用說的。回報先存進待審核清單，志工確認後才會公開。設定與審核方式見 [`docs/line-bot.md`](docs/line-bot.md)。
 
@@ -69,6 +76,17 @@
 | 花蓮縣鳳林鎮地籍圖 | 花蓮縣鳳林鎮地籍圖（含地號） | `public/fenglin_cadastral_tiles/`（z13–20 圖磚） |
 | 都市計畫土地使用分區圖 | 花蓮縣政府 ArcGIS `UP_ZONE_3857` | |
 
+### 災害防救
+
+| 圖層／資料 | 來源 | 檔案或介接 |
+|---|---|---|
+| 淹水潛勢圖（10 種降雨情境） | 經濟部水利署 水利空間資訊服務平台 `GIC_WMS`（圖層 id 107–116） | 即時出圖，`src/config/floodScenarios.ts` |
+| 即時水位、上游集水區雨量 | 經濟部水利署 開放資料（不需金鑰） | 前端直接讀取，`src/config/monitoring.ts` |
+| 水位站與警戒水位 | 水利署 河川水位測站站況 | `src/config/waterStations.json` |
+| 避難收容處所 | 內政部消防署 避難收容處所點位檔（已移除管理人個資） | `public/disaster/shelters.geojson` |
+| 雨量站 | 中央氣象署 O-A0002-001（需授權碼） | Edge Function `fetch-rainfall` |
+| 官方疏散路線、集合點、警戒範圍 | 花蓮縣政府、光復鄉公所（尚未取得） | `public/disaster/*.geojson`（目前為空） |
+
 ## 技術架構
 
 - **前端**：React 19、TypeScript、Vite
@@ -78,6 +96,7 @@
   - 資料表 `messages`：留言板（`MessageBoard` 元件，目前沒有放在頁面上）
   - Storage bucket `disaster_photos`：填報時上傳的照片
   - LINE 回報：Edge Function `line-webhook`（Deno）、資料表 `line_sessions`、`line_reports`、私有 bucket `line_media`，見 [`docs/line-bot.md`](docs/line-bot.md)
+  - 災害防救：資料表 `monitoring_stations`、`monitoring_observations`、view `monitoring_latest`、`shelter_status`，Edge Function `fetch-rainfall`、`fetch-waterlevel`（pg_cron 排程），見 [`docs/disaster-module.md`](docs/disaster-module.md)。沒有部署後端時，水位與集水區雨量仍可直接從水利署讀取
 - **部署**：GitHub Pages（`gh-pages` 分支）
 
 ## 本機開發
@@ -139,6 +158,12 @@ npm run deploy
 
 需要的套件：`pyproj`、`pyshp`、`geopandas`。部分腳本把輸入檔路徑寫死在開發者電腦上，執行前請先改成自己的路徑。
 
+災害防救模組的收容處所與水位站資料由 Node 腳本產生（不需額外套件）：
+
+| 腳本 | 輸入 | 輸出 |
+|---|---|---|
+| `scripts/process_disaster_data.mjs` | 消防署避難收容處所 CSV、水利署河川水位測站站況（自動下載，或用 `--shelter-csv`、`--wra-stations` 指定本機檔案） | `public/disaster/shelters.geojson`、`src/config/waterStations.json` |
+
 ## 專案結構
 
 ```
@@ -150,11 +175,18 @@ src/
     ReportForm.tsx      填報表單與照片上傳
     ConsentModal.tsx    個資告知聲明
     SuccessModal.tsx    送出成功畫面
+    disaster/           災害防救：面板、淹水潛勢、水位站、收容處所圖層與小圖表
+  config/               淹水情境、即時水情來源、水位站
+  services/             淹水潛勢、即時水情、收容處所的資料讀取
+  hooks/                災害防救狀態與定時更新
+  styles/               災害防救樣式與全站視覺調整
   lib/supabase.ts       Supabase client
-  types/report.ts       填報資料型別
+  types/                填報與災害防救資料型別
 public/                 GeoJSON、門牌資料庫、地籍圖磚
-docs/                   影像對照頁、LINE 機器人說明
-supabase/               LINE 機器人的 Edge Function 與資料表 migration
+public/disaster/        收容處所、疏散路線等防災圖資
+scripts/                災害防救資料前處理
+docs/                   影像對照頁、LINE 機器人與災害防救說明
+supabase/               Edge Functions（LINE 機器人、即時水情排程）與資料表 migration
 *.py                    圖資前處理腳本
 deploy.js               GitHub Pages 部署腳本
 ```
